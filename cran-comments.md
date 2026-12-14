@@ -28,3 +28,17 @@ The previous upload was not accepted because `License: MIT + file LICENSE` shipp
     COPYRIGHT HOLDER: Gabriel Mihalache
 
 The full MIT text is in `LICENSE.md` at the repository root. That file is listed in `.Rbuildignore` and is not included in the package tarball.
+
+## Resubmission (version 0.1.1)
+
+Thank you for the review. This resubmission addresses both points.
+
+1. Reference format. The description now encloses only the year in parentheses: "The Nepaul-Stern Model of Attitude Stability and Constraint, Nepaul and Stern (2026) <doi:10.1017/pan.2026.10034>,".
+
+2. Authors@R. `Authors@R` now lists every author, contributor and copyright holder with the appropriate roles:
+
+* Gabriel Mihalache [aut, cre] is the author and maintainer of the package.
+* Alecia Nepaul [ctb] and Steven Stern [ctb] are the authors of the Fortran replication package (Harvard Dataverse, <doi:10.7910/DVN/DUCHYS>) that the model recursion and likelihood in this package follow. They are listed as contributors.
+* Frances Y. Kuo [ctb, cph] and Stephen Joe [ctb, cph] wrote the Sobol direction numbers (file new-joe-kuo-6.21201) used for the Sobol draws. The direction-number table in `src/core/src/sobol_polynomials.inc` comes from their data, and their BSD copyright notice and licence are kept in `src/core/src/draws.cpp` and reproduced in the new `inst/COPYRIGHTS`. They are listed as contributors and copyright holders.
+
+The package contains no other code copied or derived from other authors. The Philox generator is written for this package from the published algorithm, and optimisation uses `stats::optim()`. The generated `Author` field lists the same people and roles.

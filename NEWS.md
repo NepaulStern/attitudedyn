@@ -1,5 +1,6 @@
 # attitudedyn 0.1.1
 
+* `DESCRIPTION` lists Alecia Nepaul and Steven Stern as contributors, and Frances Y. Kuo and Stephen Joe as contributors and copyright holders of the Sobol direction numbers. The citation in the description encloses only the year in parentheses.
 * Python: the GSS readers accept plain string paths; wheels for Python 3.14.
 
 # attitudedyn 0.1.0
